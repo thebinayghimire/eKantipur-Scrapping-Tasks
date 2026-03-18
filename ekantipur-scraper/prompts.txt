@@ -1,0 +1,5 @@
+1. How to use Playwright in Python
+2. How to select elements using query_selector
+3. How to extract attributes like src
+4. How to handle None values in Python
+5. How to write JSON file in Python
